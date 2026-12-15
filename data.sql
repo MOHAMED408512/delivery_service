@@ -51,3 +51,9 @@ INSERT INTO deliveries(order_reference, description, amount, status, delivery_da
 
 
 
+UPDATE deliveries SET description = "baby pink puffer" WHERE amount = 140;
+
+
+
+
+DELETE FROM deliveries WHERE order_reference = "CMD-02";
