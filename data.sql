@@ -2,15 +2,14 @@
 
 INSERT INTO livreurs (name,phone,vehicule_type,description) VALUES
 ("Hafssa Bokniter", "0644875642","motorcycle","the best rider in safi"),
-("Meriem Tanjiya","0666646665","car","I can deliver tanjeya in seconds haha"),
+("Meriem bajbouji","0666646665","car","I can deliver tanjeya in seconds haha"),
 ("Yasine Dfli","0694360425","motorcycle","Even if im amazigh i can deliver so quick"),
 ("Mohamed Harry","0688725581","car","Dont call me Im busy"),
 ("Nassr Hmiry","0766538743","motorcycle","Pay extra if you want good service"),
 ("khalid Bonani","0677341287","car","Im here!! Call khaliiiid");
 
 
---INsertion de 30 commandes dans delivery_service
-
+-- Insertion de 30 commandes dans delivery_service
 
 INSERT INTO deliveries(order_reference, description, amount, status, delivery_date, livreur_id) VALUES
 ('CMD-01', '2x pizza margherita and drinks', 140.00, 'delivered', '2026-08-05', 1),
@@ -45,15 +44,11 @@ INSERT INTO deliveries(order_reference, description, amount, status, delivery_da
 ('CMD-30', 'médicaments express bag', 295.00, 'delivered', '2026-12-13', 1);
 
 
-
-
-
-
-
+-- update deliveries
 
 UPDATE deliveries SET description = "baby pink puffer" WHERE amount = 140;
 
 
-
+-- delete one from deliveries
 
 DELETE FROM deliveries WHERE order_reference = "CMD-02";
