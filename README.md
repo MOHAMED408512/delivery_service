@@ -18,3 +18,4 @@ Application de gestion des livraisons et des livreurs conçue avec **MySQL** (et
 1. Exécuter `database.sql` pour créer la structure de la base de données.
 2. Exécuter `data.sql` pour alimenter les tables.
 3. Tester les requêtes depuis `queries.sql`.
+
