@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Manager</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-blue-200 min-h-screen flex flex-col justify-between">
+
+    <div>
+        <!-- Header -->
+        <header class="flex flex-row justify-start items-center gap-3 bg-blue-300 p-4 mb-4 rounded">
+            <h1 class="text-xl font-bold text-blue-800 hover:underline">Delivery Manager</h1>
+        </header>
+
+        <!-- Main -->
+        <main class="px-4 pb-4 max-w-xl mx-auto">
+
+            <!-- Formulaire d'ajout de livraison -->
+            <form id="deliveryForm" class="bg-white p-4 rounded grid grid-cols-1 gap-2">
+                <h2 class="text-lg font-bold mb-1">Ajouter une livraison</h2>
+
+                <!-- Référence de la commande -->
+                <input 
+                    id="order_reference" 
+                    name="order_reference" 
+                    type="text" 
+                    aria-label="Référence de la commande" 
+                    placeholder="Référence de la commande (ex: CMD-001)" 
+                    required 
+                    class="p-2 rounded border"
+                >
+
+                <!-- Description de la commande -->
+                <textarea 
+                    id="description" 
+                    name="description" 
+                    rows="3" 
+                    aria-label="Description de la commande" 
+                    placeholder="Description de la commande" 
+                    required 
+                    class="p-2 rounded border"
+                ></textarea>
+
+                <!-- Montant de la commande -->
+                <input 
+                    id="amount" 
+                    name="amount" 
+                    type="number" 
+                    step="0.01" 
+                    min="0" 
+                    aria-label="Montant en DH" 
+                    placeholder="Montant en (DH)" 
+                    required 
+                    class="p-2 rounded border"
+                >
+
+                <!-- Date de livraison -->
+                <input 
+                    id="delivery_date" 
+                    name="delivery_date" 
+                    type="date" 
+                    aria-label="Date de livraison" 
+                    required 
+                    class="p-2 rounded border"
+                >
+
+                <!-- Statut de la livraison -->
+                <select 
+                    id="status" 
+                    name="status" 
+                    aria-label="Statut de la livraison" 
+                    required 
+                    class="p-2 rounded border"
+                >
+                    <option value="">Choisir le statut</option>
+                    <option value="pending">Pending</option>
+                    <option value="delivered">Delivered</option>
+                </select>
+
+                <!-- Sélection du livreur -->
+                <select 
+                    id="livreur_id" 
+                    name="livreur_id" 
+                    aria-label="Livreur" 
+                    required 
+                    class="p-2 rounded border"
+                >
+                    <option value="">Choisir un livreur</option>
+                    <option value="1">Youssef Benali</option>
+                    <option value="2">Sara Mansouri</option>
+                    <option value="3">Karim Idrissi</option>
+                </select>
+
+                <!-- Bouton d'envoi -->
+                <button 
+                    type="submit" 
+                    class="bg-blue-700 text-white px-4 py-2 rounded font-bold mt-2 hover:bg-blue-800 cursor-pointer"
+                >
+                    Enregistrer la livraison
+                </button>
+            </form>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center text-sm text-gray-600 py-4 mt-6">
+        <p class="font-bold text-blue-600 hover:opacity-90 hover:underline">Delivery Manager - YouCode 2026</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+

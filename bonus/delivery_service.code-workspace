@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../Downloads/mysql-docker-kit/mysql-docker"
+		}
+	],
+	"settings": {}
+}

@@ -1,19 +1,20 @@
- database.sql --- Builds the structure. Creates the database delivery_service and the 2 tables (couriers, deliveries) with all keys and constraints.
+# Delivery Manager (`delivery_service`)
+
+Application de gestion des livraisons et des livreurs conçue avec **MySQL** (et une interface bonus en HTML/Tailwind CSS).
+
+## Schéma ERD
 
 
+![alt text](image.png)
+## Structure du projet
 
+- `database.sql` : Création de la base de données et des tables (`livreurs` et `deliveries`).
+- `data.sql` : Insertion des données de test.
+- `queries.sql` : Requêtes SQL de consultation, jointures et agrégations.
+- `bonus/` : Requêtes SQL avancées et formulaire d'ajout de livraison.
 
-data.sql ---Fills the tables with data. 6+ couriers, 30+ deliveries, plus 1 UPDATE and 1 DELETE.	Day 2
+## Installation
 
-
-
-
-queries.sql	--- Asks questions to the data. The 10 search/filter queries and the 9 statistics queries.	Day 3 and 4
-
-
-
-
-database.sql = the empty rooms and walls (structure)
-data.sql = the furniture (data)
-queries.sql = looking for things in the house (questions)
-README.md = the instructions for visitors
+1. Exécuter `database.sql` pour créer la structure de la base de données.
+2. Exécuter `data.sql` pour alimenter les tables.
+3. Tester les requêtes depuis `queries.sql`.
